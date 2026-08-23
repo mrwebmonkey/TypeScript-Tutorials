@@ -1,5 +1,3 @@
-"use strict";
-Object.defineProperty(exports, "__esModule", { value: true });
 const API_KEY = "diuf7nfjk34908r9230jklndkloi$@&^*^#";
 function connect(key) {
     return "connected";
@@ -22,4 +20,5 @@ if (typeof res === "string") {
 function neverReturn() {
     while (true) { }
 }
+export {};
 //# sourceMappingURL=moreTypes.js.map

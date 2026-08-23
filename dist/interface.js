@@ -1,11 +1,9 @@
-"use strict";
 // type details = {
 //     name: string
 //     age: number
 //     batch: string
 //     isverify: boolean
 // }
-Object.defineProperty(exports, "__esModule", { value: true });
 class d3 {
     c = "BCA";
 }
@@ -18,4 +16,5 @@ class d2 {
 const newUser = {
     name: "raj"
 };
+export {};
 //# sourceMappingURL=interface.js.map

@@ -1,5 +1,3 @@
-"use strict";
-Object.defineProperty(exports, "__esModule", { value: true });
 // Required
 const placeOrder2 = (order) => {
     console.log("order details: ", order);
@@ -25,4 +23,5 @@ const placeOrder5 = (order) => {
     console.log("order details: ", order);
 };
 placeOrder5({ quantity: 2 });
+export {};
 //# sourceMappingURL=objectTS.js.map
